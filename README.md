@@ -46,7 +46,7 @@ These are tool-reported FPGA implementation results, not measurements from a phy
 
 ## Project Documentation
 
-The complete project documentation is available in the [`documentation`](documentation/) folder.
+The complete project documentation is available in the PDF uploaded in the repository
 
 It includes the Verilog source code, testbenches, design decisions, tool commands, synthesis and implementation flow, visualizations, and analysis of the results.
 
